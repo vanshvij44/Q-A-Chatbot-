@@ -1,0 +1,13 @@
+prefix=C:/Users/vansh/OneDrive/Desktop/LangchainProojects/Q&AChatbot/venv26/Library
+exec_prefix=C:/Users/vansh/OneDrive/Desktop/LangchainProojects/Q&AChatbot/venv26/Library
+libdir=C:/Users/vansh/OneDrive/Desktop/LangchainProojects/Q&AChatbot/venv26/Library/lib
+sharedlibdir=C:/Users/vansh/OneDrive/Desktop/LangchainProojects/Q&AChatbot/venv26/Library/lib
+includedir=C:/Users/vansh/OneDrive/Desktop/LangchainProojects/Q&AChatbot/venv26/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.2.13
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}
